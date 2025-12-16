@@ -5,6 +5,4 @@ export type TTProduct = {
   quantity: number;
 };
 
-export type TTheme = {
-  theme: "white" | "black";
-};
+export type TTheme = "white" | "black";
